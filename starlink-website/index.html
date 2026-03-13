@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starlink Montage Luzern</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Starlink Montage Luzern</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#services">Dienstleistungen</a></li>
+                    <li><a href="#gallery">Installationen</a></li>
+                    <li><a href="#how">So funktioniert's</a></li>
+                    <li><a href="#pricing">Preise</a></li>
+                    <li><a href="#area">Servicegebiet</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+                <div class="burger">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <h1>Starlink Installation in Luzern &amp; Zentralschweiz</h1>
+            <p>Schnelle und professionelle Starlink Montage für Zuhause und Unternehmen.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn gradient-btn">Kostenloses Angebot anfragen</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="container">
+            <h2>Unsere Dienstleistungen</h2>
+            <div class="cards">
+                <div class="card">
+                    <i class="fas fa-satellite-dish fa-3x"></i>
+                    <h3>Starlink Installation</h3>
+                    <ul>
+                        <li>Montage der Antenne</li>
+                        <li>Dach / Wand Installation</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <i class="fas fa-wrench fa-3x"></i>
+                    <h3>Optimierung</h3>
+                    <ul>
+                        <li>Perfekte Ausrichtung</li>
+                        <li>Geschwindigkeitstest</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <i class="fas fa-building fa-3x"></i>
+                    <h3>Business Installation</h3>
+                    <ul>
+                        <li>Firmen &amp; Büros</li>
+                        <li>WLAN Setup</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section">
+        <div class="container">
+            <h2>Unsere Starlink Installationen</h2>
+            <div class="gallery-grid">
+                <article class="gallery-item collage-left-top">
+                    <img src="images/Website images/Starlink.jpg" alt="Starlink Installation in Luzern">
+                </article>
+                <article class="gallery-item collage-center">
+                    <img src="images/Website images/Starlink Antenna V2.jpg" alt="Starlink Antenne Montage auf einem Dach">
+                </article>
+                <article class="gallery-item collage-right-top">
+                    <img src="images/Website images/SpaceX Starlink_ early speed tests reveal big strength for constellation.jpg" alt="Starlink Installation in der Zentralschweiz">
+                </article>
+                <article class="gallery-item collage-left-bottom">
+                    <img src="images/Website images/Starlink (1).jpg" alt="Starlink Installation für Unternehmen">
+                </article>
+                <article class="gallery-item collage-right-bottom">
+                    <img src="images/Website images/Starlink (2).jpg" alt="Starlink Internet für Privat und Business">
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="how" class="section">
+        <div class="container">
+            <h2>So funktioniert's</h2>
+            <div class="steps">
+                <div class="step">
+                    <i class="fas fa-envelope fa-2x"></i>
+                    <h4>Anfrage senden</h4>
+                </div>
+                <div class="step">
+                    <i class="fas fa-calendar-alt fa-2x"></i>
+                    <h4>Termin vereinbaren</h4>
+                </div>
+                <div class="step">
+                    <i class="fas fa-tools fa-2x"></i>
+                    <h4>Installation &amp; Internet aktiv</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="section">
+        <div class="container">
+            <h2>Preise</h2>
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <h3>Standard Installation</h3>
+                    <p>CHF 250 – 350</p>
+                </div>
+                <div class="pricing-card">
+                    <h3>Dach Installation</h3>
+                    <p>CHF 350 – 500</p>
+                </div>
+                <div class="pricing-card">
+                    <h3>Business Installation</h3>
+                    <p>ab CHF 500</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="area" class="section">
+        <div class="container">
+            <h2>Servicegebiet</h2>
+            <p>Luzern, Zug, Schwyz, Nidwalden, Obwalden, Uri</p>
+            <!-- map container -->
+            <div id="map"></div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Kontakt</h2>
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Telefon</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                <div class="form-group">
+                    <label for="address">Adresse</label>
+                    <input type="text" id="address" name="address">
+                </div>
+                <div class="form-group">
+                    <label for="message">Nachricht</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+                <button type="submit" class="btn gradient-btn">Termin anfragen</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <h3>Starlink Montage Luzern</h3>
+                    <p>Telefon: +41 79 123 45 67</p>
+                    <p>Email: info@starlink-luzern.ch</p>
+                    <p>Servicegebiet: Luzern &amp; Zentralschweiz</p>
+                </div>
+                <div class="social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2026 Starlink Montage Luzern</p>
+        </div>
+    </footer>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
